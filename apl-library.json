@@ -1,20 +1,20 @@
 {
-  "name": "sql_compare",
-  "package": "sql-compare",
-  "version": "1.0.0",
-  "title": "مكتبة sql_compare — مكتبة sql_compare للغة APL للغة APL",
-  "description": "مكتبة sql_compare للغة APL. كلمات عربية للغة APL تلف حزمة sql_compare.",
-  "entry": "sql_compare_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sql-compare"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sql_compare"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sql_compare"
+ "name": "sql_compare",
+ "package": "sql-compare",
+ "version": "1.0.0",
+ "title": "مكتبة sql_compare للغة APL",
+ "description": "مكتبة sql_compare للغة APL. كلمات عربية للغة APL تلف حزمة sql_compare.",
+ "entry": "sql_compare_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sql-compare"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sql_compare"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sql_compare"
 }
